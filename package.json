@@ -1,0 +1,16 @@
+{
+  "name": "basic_backend",
+  "version": "1.0.0",
+  "description": "basic backend practice",
+  "keywords": [
+    "basic",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "Thota Ashwith",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "echo \"Error: no test specified\" && exit 1"
+  }
+}
